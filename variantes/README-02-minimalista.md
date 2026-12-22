@@ -37,10 +37,18 @@ Full Stack Developer with a product mindset. I care about the full path of a fea
 
 ## Estadísticas · Stats
 
+<!--
+  Actívalas cuando tengas repos y commits públicos: ahora imprimirían
+  ceros y "No languages data". Nota: NO uses include_all_commits=true,
+  es lo que dispara el error "Could not fetch total commits".
+
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&hide_title=true&bg_color=00000000&icon_color=57606A&text_color=57606A" alt="stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&hide_border=true&hide_title=true&hide=issues&bg_color=00000000&icon_color=57606A&text_color=57606A" alt="stats"/>
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-rms-sys&layout=compact&langs_count=6&hide_border=true&hide_title=true&bg_color=00000000&text_color=57606A" alt="top langs"/>
 </p>
+-->
+
+Métricas desactivadas hasta que haya actividad pública que mostrar.
 
 ---
 

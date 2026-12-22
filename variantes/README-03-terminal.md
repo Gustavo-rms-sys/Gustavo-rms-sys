@@ -53,10 +53,19 @@ root@gustavo:~$ git log --stat --author="Gustavo"
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=00FF66&icon_color=00FF66&text_color=C9D1D9&ring_color=00FF66" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-rms-sys&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9" alt="langs"/>
+<!--
+  Actívalas cuando tengas actividad pública. Dos avisos comprobados:
+  - NO uses include_all_commits=true: dispara "Could not fetch total commits".
+  - github-readme-activity-graph.vercel.app no respondía al proxy de
+    GitHub, por eso no está aquí. Pruébalo antes de añadirlo.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gustavo-rms-sys&bg_color=0D1117&color=C9D1D9&line=00FF66&point=00FF66&area=true&hide_border=true&custom_title=commit%20history" width="98%" alt="graph"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&hide_border=true&hide=issues&bg_color=0D1117&title_color=00FF66&icon_color=00FF66&text_color=C9D1D9&ring_color=00FF66" alt="stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-rms-sys&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9" alt="langs"/>
+-->
+
+```text
+fatal: no commits yet — stats disabled until there is activity
+```
 
 </div>
 
