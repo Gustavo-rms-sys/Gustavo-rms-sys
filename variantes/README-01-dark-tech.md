@@ -55,7 +55,7 @@ const gustavo = {
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=22D3EE&icon_color=A855F7&text_color=94A3B8&hide=issues" alt="estadísticas de GitHub"/>
-<img height="170" src="https://github-readme-streak-stats.demolab.com?user=Gustavo-rms-sys&hide_border=true&background=0A0E14&stroke=162233&ring=22D3EE&fire=A855F7&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=475569&sideNums=E2E8F0&currStreakNum=E2E8F0" alt="racha de contribuciones"/>
+<img height="170" src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/status.svg" alt="Estado: Full Stack Developer, disponible para proyectos"/>
 
 <br/><br/>
 
