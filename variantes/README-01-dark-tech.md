@@ -89,6 +89,14 @@ const gustavo: Developer = {
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gustavo-rms-sys&bg_color=0F172A&color=E2E8F0&line=22D3EE&point=8B5CF6&area=true&hide_border=true&custom_title=Actividad%20de%20contribuciones" width="98%" alt="activity graph"/>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-light.svg"/>
+  <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-dark.svg" width="98%" alt="animación de contribuciones"/>
+</picture>
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:0EA5E9&height=3&section=header" width="100%" alt="divider"/>
