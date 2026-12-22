@@ -54,7 +54,7 @@ const gustavo = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/arquitectura.svg" width="100%" alt="Arquitectura de extremo a extremo: interfaz, lógica, API, datos e infraestructura"/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/arquitectura.svg?v=2" width="100%" alt="Arquitectura de extremo a extremo: interfaz, lógica, API, datos e infraestructura"/>
 
 </div>
 
