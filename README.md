@@ -50,35 +50,37 @@ const gustavo = {
 
 <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg" width="100%" alt=""/>
 
-## `03` ▸ MÉTRICAS · METRICS
+## `03` ▸ CÓMO TRABAJO · HOW I WORK
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=22D3EE&icon_color=A855F7&text_color=94A3B8&hide=issues" alt="estadísticas de GitHub"/>
-<img height="170" src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/status.svg" alt="Estado: Full Stack Developer, disponible para proyectos"/>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-light.svg"/>
-  <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-dark.svg" width="98%" alt="animación del grid de contribuciones"/>
-</picture>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/arquitectura.svg" width="100%" alt="Arquitectura de extremo a extremo: interfaz, lógica, API, datos e infraestructura"/>
 
 </div>
 
 <!--
-  Lenguajes más usados: actívalo cuando tengas repos públicos con código.
-  Ahora mismo imprimiría "No languages data" y queda feo.
+  ─── MÉTRICAS: actívalas cuando tengas actividad pública ───
 
+  Ahora mismo las tres imprimirían ceros o cuadrículas vacías, que resta
+  más de lo que suma. Descomenta el bloque cuando tengas repos y commits.
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=22D3EE&icon_color=A855F7&text_color=94A3B8&hide=issues" alt="estadísticas"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-rms-sys&layout=compact&langs_count=8&hide_border=true&bg_color=0A0E14&title_color=22D3EE&text_color=94A3B8" alt="lenguajes"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-light.svg"/>
+  <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-dark.svg" width="98%" alt="grid de contribuciones"/>
+</picture>
+
+</div>
 -->
 
 <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg" width="100%" alt=""/>
 
 ## `04` ▸ PROYECTOS · PROJECTS
-
-<div align="center">
 
 <!--
   Pega una tarjeta por repo cambiando NOMBRE-DEL-REPO.
@@ -89,15 +91,13 @@ const gustavo = {
 </a>
 -->
 
-```text
+```console
 ~/projects $ ls -la
 total 0
-drwxr-xr-x   .   [ en construcción · under construction ]
+drwxr-xr-x  .  [ en construcción · under construction ]
 ```
 
-<sub>Los primeros repositorios llegan pronto · First repositories coming soon</sub>
-
-</div>
+<div align="center"><sub>Los primeros repositorios llegan pronto · First repositories coming soon</sub></div>
 
 <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg" width="100%" alt=""/>
 
