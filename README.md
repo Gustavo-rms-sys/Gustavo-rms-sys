@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/banner.svg" width="100%" alt="Gustavo RMS — Full Stack Developer"/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/banner.svg" width="100%" alt=" Marco Gustavo Miranda Cruz — Full Stack Developer"/>
 
 <br/>
 
