@@ -24,7 +24,7 @@ const marco = {
   nombre:      "Ing. Marco Gustavo Miranda Cruz",
   rol:         "Full Stack Developer · Ingeniero de Sistemas",
   enfoque:     ["Web Apps", "APIs REST", "Automatización", "Infraestructura"],
-  stack:       ["TypeScript", "React", "Node.js", "Python", "PostgreSQL", "Docker"],
+  stack:       ["TypeScript", "React", "Node.js", "C#", "Python", "PostgreSQL", "Docker"],
   entorno:     ["Linux", "Windows Server", "Git", "VS Code"],
   aprendiendo: "Arquitectura de software y prácticas de DevOps",
   principio:   "Si no está documentado, no está terminado.",
@@ -38,9 +38,26 @@ const marco = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/stack.svg?v=1" width="88%" alt="Stack técnico: lenguajes, frontend, backend, datos y sistemas"/>
+<sub>**LENGUAJES · LANGUAGES**</sub><br/>
+<img src="https://skillicons.dev/icons?i=ts,js,cs,python,bash,powershell&theme=dark" alt="TypeScript, JavaScript, C#, Python, Bash, PowerShell"/>
+
+<sub>**FRONTEND**</sub><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css&theme=dark" alt="React, Next.js, Tailwind CSS, Vite, HTML5, CSS3"/>
+
+<sub>**BACKEND · DATOS**</sub><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,postgres,mysql,mongodb&theme=dark" alt="Node.js, Express, .NET, PostgreSQL, MySQL, MongoDB"/>
+
+<sub>**SISTEMAS · DEVOPS**</sub><br/>
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode&theme=dark" alt="Linux, Docker, Git, GitHub, VS Code"/>
 
 </div>
+
+<!--
+  Alternativa sin logos de colores: assets/stack.svg, una rejilla de chips
+  en la paleta azul/crema. Cambia este bloque entero por esta línea:
+
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/stack.svg?v=2" width="88%" alt="Stack técnico"/>
+-->
 
 <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
@@ -48,7 +65,7 @@ const marco = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/arquitectura.svg?v=4" width="100%" alt="Arquitectura de extremo a extremo: interfaz, lógica, API, datos e infraestructura"/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/arquitectura.svg?v=5" width="100%" alt="Arquitectura de extremo a extremo: interfaz, lógica, API, datos e infraestructura"/>
 
 </div>
 

@@ -9,7 +9,7 @@
 └──────────────────────────────────────────────────
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=C6BCA4&center=true&vCenter=true&width=620&lines=marco%40dev%3A~%24+whoami;%3E+ingeniero+de+sistemas+%7C+full+stack;marco%40dev%3A~%24+cat+stack.txt;%3E+typescript+python+node+postgres+docker" alt="terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=C6BCA4&center=true&vCenter=true&width=620&lines=marco%40dev%3A~%24+whoami;%3E+ingeniero+de+sistemas+%7C+full+stack;marco%40dev%3A~%24+cat+stack.txt;%3E+typescript+csharp+node+dotnet+postgres" alt="terminal"/>
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-marco--gustavo--miranda--cruz-1F2D42?style=flat-square&logo=linkedin&logoColor=C6BCA4&labelColor=0E1623)](https://www.linkedin.com/in/marco-gustavo-miranda-cruz-0a0640456/)
 [![Correo](https://img.shields.io/badge/correo-marcog.mirandac.sis%40gmail.com-1F2D42?style=flat-square&logo=maildotru&logoColor=C6BCA4&labelColor=0E1623)](mailto:marcog.mirandac.sis@gmail.com)
@@ -41,9 +41,9 @@ marco@dev:~$ ls -la ~/stack/
 ```
 
 ```text
-drwxr-xr-x  languages/   TypeScript  JavaScript  Python  Bash  PowerShell
+drwxr-xr-x  languages/   TypeScript  JavaScript  C#  Python  Bash  PowerShell
 drwxr-xr-x  frontend/    React  Next.js  TailwindCSS  Vite  HTML5  CSS3
-drwxr-xr-x  backend/     Node.js  Express  REST APIs
+drwxr-xr-x  backend/     Node.js  Express  C#  .NET  REST APIs
 drwxr-xr-x  databases/   PostgreSQL  MySQL  MongoDB
 drwxr-xr-x  systems/     Linux  WindowsServer  Docker  Git  GitHubActions
 ```

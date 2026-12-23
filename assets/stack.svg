@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306" role="img" aria-label="Stack tecnico: lenguajes, frontend, backend, datos y sistemas">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="306" viewBox="0 0 840 306" role="img" aria-label="Stack tecnico: lenguajes, frontend, backend, datos y sistemas">
   <defs>
     <pattern id="kgrid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0 H0 V32" fill="none" stroke="#131D2B" stroke-width="1"/>
@@ -9,15 +9,15 @@
     </linearGradient>
   </defs>
 
-  <rect width="800" height="306" fill="#0E1623"/>
-  <rect width="800" height="306" fill="url(#kgrid)" opacity="0.7"/>
+  <rect width="840" height="306" fill="#0E1623"/>
+  <rect width="840" height="306" fill="url(#kgrid)" opacity="0.7"/>
 
-  <text x="400" y="32" text-anchor="middle"
+  <text x="420" y="32" text-anchor="middle"
         font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
         font-size="13" letter-spacing="5" fill="#7E8FA6">
     STACK TÉCNICO · TECH STACK
   </text>
-  <rect x="300" y="42" width="200" height="1" fill="url(#krule)"/>
+  <rect x="320" y="42" width="200" height="1" fill="url(#krule)"/>
 
   <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
 
@@ -32,9 +32,10 @@
     <g fill="#16202E" stroke="#22314A">
       <rect x="176" y="56" width="118" height="30" rx="5"/>
       <rect x="304" y="56" width="118" height="30" rx="5"/>
-      <rect x="432" y="56" width="82"  height="30" rx="5"/>
-      <rect x="524" y="56" width="64"  height="30" rx="5"/>
-      <rect x="598" y="56" width="118" height="30" rx="5"/>
+      <rect x="432" y="56" width="46"  height="30" rx="5"/>
+      <rect x="488" y="56" width="82"  height="30" rx="5"/>
+      <rect x="580" y="56" width="64"  height="30" rx="5"/>
+      <rect x="654" y="56" width="118" height="30" rx="5"/>
 
       <rect x="176" y="104" width="73"  height="30" rx="5"/>
       <rect x="259" y="104" width="91"  height="30" rx="5"/>
@@ -45,8 +46,10 @@
 
       <rect x="176" y="152" width="91"  height="30" rx="5"/>
       <rect x="277" y="152" width="91"  height="30" rx="5"/>
-      <rect x="378" y="152" width="109" height="30" rx="5"/>
-      <rect x="497" y="152" width="82"  height="30" rx="5"/>
+      <rect x="378" y="152" width="46"  height="30" rx="5"/>
+      <rect x="434" y="152" width="64"  height="30" rx="5"/>
+      <rect x="508" y="152" width="109" height="30" rx="5"/>
+      <rect x="627" y="152" width="82"  height="30" rx="5"/>
 
       <rect x="176" y="200" width="118" height="30" rx="5"/>
       <rect x="304" y="200" width="73"  height="30" rx="5"/>
@@ -63,9 +66,10 @@
     <g font-size="13" fill="#E3D9C6" text-anchor="middle">
       <text x="235" y="76">TypeScript</text>
       <text x="363" y="76">JavaScript</text>
-      <text x="473" y="76">Python</text>
-      <text x="556" y="76">Bash</text>
-      <text x="657" y="76">PowerShell</text>
+      <text x="455" y="76">C#</text>
+      <text x="529" y="76">Python</text>
+      <text x="612" y="76">Bash</text>
+      <text x="713" y="76">PowerShell</text>
 
       <text x="212" y="124">React</text>
       <text x="304" y="124">Next.js</text>
@@ -76,8 +80,10 @@
 
       <text x="221" y="172">Node.js</text>
       <text x="322" y="172">Express</text>
-      <text x="432" y="172">REST APIs</text>
-      <text x="538" y="172">Python</text>
+      <text x="401" y="172">C#</text>
+      <text x="466" y="172">.NET</text>
+      <text x="562" y="172">REST APIs</text>
+      <text x="668" y="172">Python</text>
 
       <text x="235" y="220">PostgreSQL</text>
       <text x="340" y="220">MySQL</text>

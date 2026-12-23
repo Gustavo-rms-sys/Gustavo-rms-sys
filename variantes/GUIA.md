@@ -18,10 +18,8 @@ Por eso el banner, los divisores, el footer y el diagrama de arquitectura son
 **SVG propios en `assets/`**, servidos desde este mismo repositorio. No se caen,
 no tienen rate limit y el diseño es único.
 
-El stack también acabó siendo un SVG propio: los iconos de marca de
-`skillicons.dev` funcionaban, pero sus colores corporativos desentonaban con
-una paleta sobria. Lo único externo que queda es `shields.io`, para las chapas
-pequeñas de contacto.
+Lo externo que queda es `skillicons.dev` (los logos del stack) y `shields.io`
+(las chapas de contacto). Ambos respondieron correctamente en las pruebas.
 
 ## La paleta
 
@@ -49,17 +47,30 @@ Las animaciones son lentas y tenues a propósito (barridos de 13-15 s, opacidad
 | Archivo | Qué es |
 | :--- | :--- |
 | `assets/banner.svg` | Cabecera: nombre en serif, rejilla y barrido muy tenues, prompt con cursor |
-| `assets/stack.svg` | Rejilla de chips por categoría (lenguajes, frontend, backend, datos, sistemas) |
+| `assets/stack.svg` | Rejilla de chips por categoría. **No está activo** — alternativa sobria a los logos de colores |
 | `assets/arquitectura.svg` | Diagrama de 5 capas con pulsos de datos y barra de disponibilidad |
 | `assets/divider.svg` | Separador con destello lento |
 | `assets/footer.svg` | Cierre con el nombre, a juego con el banner |
 
 ### Añadir o quitar tecnologías del stack
 
-`assets/stack.svg` tiene los chips a mano: un `<rect>` y un `<text>` por cada
-uno. El ancho del rect es `nº de caracteres × 9 + 28`, y el `<text>` va
-centrado en su mitad. Si cambias un nombre, recalcula el ancho o quedará
-descuadrado. Las filas empiezan en `x=176` y van separadas 10 px.
+El stack activo son los **logos de `skillicons.dev`**, en cuatro filas dentro
+de la sección 02 del README. Para añadir una tecnología basta con meter su
+clave en el parámetro `i=`, separada por comas:
+
+```
+https://skillicons.dev/icons?i=ts,js,cs,python,bash,powershell&theme=dark
+```
+
+El catálogo de claves está en https://skillicons.dev — `cs` es C#, `dotnet`
+es .NET. Comprueba que la clave existe antes de darla por buena: si no existe,
+no da error, simplemente no dibuja ese icono.
+
+**La alternativa sin logos** (`assets/stack.svg`) está dentro de un bloque
+comentado justo debajo, con la línea lista para pegar. Ahí los chips van a
+mano: un `<rect>` y un `<text>` por cada uno, con ancho
+`nº de caracteres × 9 + 28` y el texto centrado en su mitad. Si cambias un
+nombre, recalcula el ancho o quedará descuadrado.
 
 ### Cómo funcionan
 
@@ -111,8 +122,8 @@ Cambia `02` por `03` o `01` según el que quieras.
    `?v=` después de tocar un SVG.
 2. **El stack del diagrama** — `assets/arquitectura.svg`, los cinco bloques
    `INTERFAZ / LÓGICA / API / DATOS / INFRA`. Caben ~22 caracteres por línea.
-3. **Los chips del stack** — `assets/stack.svg`, con la regla de anchos de
-   arriba.
+3. **El stack** — los parámetros `i=` de skillicons en la sección 02 del
+   README (ver arriba).
 4. **Contacto** — correo y LinkedIn están en la cabecera y en la sección 05
    del README. Son cuatro sitios en total; búscalos con `grep -n linkedin`.
 5. **Proyectos** — bloque comentado en la sección 04; cambia `NOMBRE-DEL-REPO`.

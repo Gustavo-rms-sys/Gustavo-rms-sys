@@ -27,9 +27,9 @@ Full Stack Developer with a product mindset. I care about the full path of a fea
 
 | Área · Area | Tecnologías · Technologies |
 | :--- | :--- |
-| **Lenguajes** | TypeScript · JavaScript · Python · Bash · PowerShell |
+| **Lenguajes** | TypeScript · JavaScript · C# · Python · Bash · PowerShell |
 | **Frontend** | React · Next.js · Tailwind CSS · Vite · HTML5 · CSS3 |
-| **Backend** | Node.js · Express · APIs REST |
+| **Backend** | Node.js · Express · C# · .NET · APIs REST |
 | **Datos** | PostgreSQL · MySQL · MongoDB |
 | **Infra & Tools** | Linux · Windows Server · Docker · Git · GitHub Actions |
 

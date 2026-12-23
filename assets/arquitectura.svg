@@ -64,8 +64,8 @@
       <text x="368" y="104" text-anchor="middle" font-size="14" letter-spacing="2.5" fill="#E3D9C6">LÓGICA</text>
       <rect x="290" y="114" width="156" height="1" fill="#1F2D42"/>
       <g font-size="13.5" fill="#8FA0B5" text-anchor="middle">
-        <text x="368" y="138">Node.js</text>
-        <text x="368" y="158">Express</text>
+        <text x="368" y="138">Node.js · Express</text>
+        <text x="368" y="158">C# · .NET</text>
         <text x="368" y="178">Python</text>
       </g>
     </g>
