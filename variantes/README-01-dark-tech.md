@@ -107,13 +107,16 @@ alphabetically on its own. Topics enable the filter chips on top of the list.*
 | 🌐 | Redes y comunicaciones | `net-` | <sub>en preparación</sub> |
 | 🗄️ | Bases de datos | `db-` | <sub>en preparación</sub> |
 | 🤖 | Inteligencia artificial | `ia-` | <sub>en preparación</sub> |
-| 💻 | Programación y software | `sw-` | **[sw-gestion-docente](https://github.com/Gustavo-rms-sys/sw-gestion-docente)** |
+| 💻 | Programación y software | `sw-` | **[sw-fipsisoft-web](https://github.com/Gustavo-rms-sys/sw-fipsisoft-web)** · **[sw-gestion-docente](https://github.com/Gustavo-rms-sys/sw-gestion-docente)** |
 | ⚙️ | Sistemas, IoT y simulación | `sis-` | <sub>en preparación</sub> |
 
 ### Destacados · Featured
 
 <div align="center">
 
+<a href="https://github.com/Gustavo-rms-sys/sw-fipsisoft-web">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gustavo-rms-sys&repo=sw-fipsisoft-web&hide_border=true&bg_color=0E1623&title_color=C6BCA4&text_color=8FA0B5&icon_color=6C9BD1" alt="sw-fipsisoft-web"/>
+</a>
 <a href="https://github.com/Gustavo-rms-sys/sw-gestion-docente">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gustavo-rms-sys&repo=sw-gestion-docente&hide_border=true&bg_color=0E1623&title_color=C6BCA4&text_color=8FA0B5&icon_color=6C9BD1" alt="sw-gestion-docente"/>
 </a>
