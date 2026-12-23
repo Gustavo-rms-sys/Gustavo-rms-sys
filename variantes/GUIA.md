@@ -18,17 +18,50 @@ Por eso el banner, los divisores, el footer y el diagrama de arquitectura son
 **SVG propios en `assets/`**, servidos desde este mismo repositorio. No se caen,
 no tienen rate limit y el diseño es único.
 
-Lo único externo que queda es `skillicons.dev` (los iconos del stack) y
-`shields.io` (las chapas pequeñas). Ambos respondieron correctamente.
+El stack también acabó siendo un SVG propio: los iconos de marca de
+`skillicons.dev` funcionaban, pero sus colores corporativos desentonaban con
+una paleta sobria. Lo único externo que queda es `shields.io`, para las chapas
+pequeñas de contacto.
+
+## La paleta
+
+Azul marino y crema, sobria y formal. Si cambias un color, cámbialo en los
+cinco SVG para que no se rompa la unidad.
+
+| Uso | Color |
+| :--- | :--- |
+| Fondo | `#0E1623` |
+| Paneles y chips | `#131D2B` · `#16202E` |
+| Bordes | `#1F2D42` · `#22314A` |
+| Crema (nombre, titulares) | `#E8DED0` · `#E3D9C6` · `#C6BCA4` |
+| Azul acero (acentos) | `#6C9BD1` · `#4F7CAE` |
+| Texto secundario | `#8FA0B5` · `#7E8FA6` · `#5C6E85` |
+| Verde de disponibilidad | `#86A98F` |
+
+Tipografía: **serif** (Georgia) solo para el nombre — es lo que da el aire
+formal — y **monoespaciada** para todo lo técnico. No mezcles más fuentes.
+
+Las animaciones son lentas y tenues a propósito (barridos de 13-15 s, opacidad
+0.05). Si las aceleras o subes la opacidad, vuelve el efecto neón.
 
 ## Los assets
 
 | Archivo | Qué es |
 | :--- | :--- |
-| `assets/banner.svg` | Cabecera: rejilla animada, haz de barrido, título con glow, prompt con cursor |
-| `assets/divider.svg` | Separador con destello que recorre la línea |
+| `assets/banner.svg` | Cabecera: nombre en serif, rejilla y barrido muy tenues, prompt con cursor |
+| `assets/stack.svg` | Rejilla de chips por categoría (lenguajes, frontend, backend, datos, sistemas) |
 | `assets/arquitectura.svg` | Diagrama de 5 capas con pulsos de datos y barra de disponibilidad |
-| `assets/footer.svg` | Cierre a juego con el banner |
+| `assets/divider.svg` | Separador con destello lento |
+| `assets/footer.svg` | Cierre con el nombre, a juego con el banner |
+
+### Añadir o quitar tecnologías del stack
+
+`assets/stack.svg` tiene los chips a mano: un `<rect>` y un `<text>` por cada
+uno. El ancho del rect es `nº de caracteres × 9 + 28`, y el `<text>` va
+centrado en su mitad. Si cambias un nombre, recalcula el ancho o quedará
+descuadrado. Las filas empiezan en `x=176` y van separadas 10 px.
+
+### Cómo funcionan
 
 Son SVG con animación SMIL. GitHub los sirve a través de su proxy de imágenes y
 las animaciones funcionan: editas el XML a mano, sin dependencias ni build.
@@ -55,9 +88,9 @@ Hay tres diseños. El activo es el **01 · Dark tech**.
 
 | # | Archivo | Estilo |
 | :-- | :--- | :--- |
-| 01 | `README-01-dark-tech.md` | Oscuro, cian/violeta, SVG animados propios. **(activo)** |
+| 01 | `README-01-dark-tech.md` | Azul marino y crema, nombre en serif, SVG propios. **(activo)** |
 | 02 | `README-02-minimalista.md` | Sobrio, tabla de stack, sin animaciones. Para reclutadores corporativos. |
-| 03 | `README-03-terminal.md` | Consola: ASCII art, prompts `root@`, verde sobre negro. |
+| 03 | `README-03-terminal.md` | Consola: bloques de terminal y prompts `marco@dev`, en la misma paleta. |
 
 Los estilos 02 y 03 **no usan los SVG de `assets/`**: son diseños de texto puro.
 Si quieres el banner animado en ellos, copia la línea `<img ... banner.svg>`.
@@ -73,14 +106,15 @@ Cambia `02` por `03` o `01` según el que quieras.
 
 ## Qué editar
 
-1. **Tu nombre en el banner** — `assets/banner.svg`, busca `GUSTAVO RMS`
-   (aparece dos veces: la capa con glow y la nítida; cambia ambas).
-   Acuérdate de subir el `?v=` del README después.
+1. **Tu nombre** — aparece en `assets/banner.svg` y `assets/footer.svg`, y en
+   el `alt=` de las dos etiquetas `<img>` del README. Acuérdate de subir el
+   `?v=` después de tocar un SVG.
 2. **El stack del diagrama** — `assets/arquitectura.svg`, los cinco bloques
    `INTERFAZ / LÓGICA / API / DATOS / INFRA`. Caben ~22 caracteres por línea.
-3. **Los iconos del stack** — en el README, los parámetros `i=` de
-   `skillicons.dev`. El catálogo está en https://skillicons.dev
-4. **LinkedIn y otras redes** — hay un bloque comentado en la sección 05.
+3. **Los chips del stack** — `assets/stack.svg`, con la regla de anchos de
+   arriba.
+4. **Contacto** — correo y LinkedIn están en la cabecera y en la sección 05
+   del README. Son cuatro sitios en total; búscalos con `grep -n linkedin`.
 5. **Proyectos** — bloque comentado en la sección 04; cambia `NOMBRE-DEL-REPO`.
 
 ## Reactivar las métricas
@@ -110,7 +144,7 @@ Está dentro del mismo bloque comentado de métricas.
 
 Esto se edita en https://github.com/settings/profile y pesa tanto como el README:
 
-- **Name** — tu nombre real, no el usuario. Ahora está vacío.
-- **Bio** — una línea: `Full Stack Developer · Web & Systems`. Ahora está vacía.
+- **Name** — `Marco Gustavo Miranda Cruz`. Ahora está vacío.
+- **Bio** — una línea: `Ingeniero de Sistemas · Full Stack Developer`. Ahora está vacía.
 - **Location**, **Website** y **Social accounts**.
 - En la portada: **Customize your pins** para fijar hasta 6 repos.
