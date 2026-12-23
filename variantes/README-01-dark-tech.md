@@ -92,24 +92,41 @@ const marco = {
 
 <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
-## `04` ▸ PROYECTOS · PROJECTS
+## `04` ▸ REPOSITORIOS · REPOSITORIES
+
+Cada repositorio lleva un **prefijo de área**, de modo que la pestaña
+*Repositories* los agrupa sola por orden alfabético. Los `topics` de cada uno
+activan además los filtros por tema.
+
+*Each repository carries an **area prefix**, so the Repositories tab groups them
+alphabetically on its own. Topics enable the filter chips on top of the list.*
+
+| | Área · Area | Prefijo | Repositorios |
+| :-: | :--- | :--- | :--- |
+| 🔐 | Seguridad y forense digital | `sec-` | <sub>en preparación</sub> |
+| 🌐 | Redes y comunicaciones | `net-` | <sub>en preparación</sub> |
+| 🗄️ | Bases de datos | `db-` | <sub>en preparación</sub> |
+| 🤖 | Inteligencia artificial | `ia-` | <sub>en preparación</sub> |
+| 💻 | Programación y software | `sw-` | **[sw-gestion-docente](https://github.com/Gustavo-rms-sys/sw-gestion-docente)** |
+| ⚙️ | Sistemas, IoT y simulación | `sis-` | <sub>en preparación</sub> |
+
+### Destacados · Featured
+
+<div align="center">
+
+<a href="https://github.com/Gustavo-rms-sys/sw-gestion-docente">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gustavo-rms-sys&repo=sw-gestion-docente&hide_border=true&bg_color=0E1623&title_color=C6BCA4&text_color=8FA0B5&icon_color=6C9BD1" alt="sw-gestion-docente"/>
+</a>
+
+</div>
 
 <!--
-  Pega una tarjeta por repo cambiando NOMBRE-DEL-REPO.
-  Paste one card per repo, replacing NOMBRE-DEL-REPO.
+  Según publiques, añade la fila al área que toque y pega aquí su tarjeta:
 
 <a href="https://github.com/Gustavo-rms-sys/NOMBRE-DEL-REPO">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gustavo-rms-sys&repo=NOMBRE-DEL-REPO&hide_border=true&bg_color=0E1623&title_color=C6BCA4&text_color=8FA0B5&icon_color=6C9BD1" alt="repo"/>
 </a>
 -->
-
-```console
-~/projects $ ls -la
-total 0
-drwxr-xr-x  .  [ en construcción · under construction ]
-```
-
-<div align="center"><sub>Los primeros repositorios llegan pronto · First repositories coming soon</sub></div>
 
 <img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
