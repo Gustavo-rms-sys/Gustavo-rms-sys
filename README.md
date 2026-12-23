@@ -1,27 +1,28 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/banner.svg" width="100%" alt="Gustavo RMS — Full Stack Developer"/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/banner.svg?v=3" width="100%" alt="Ing. Marco Gustavo Miranda Cruz — Full Stack Developer"/>
 
 <br/>
 
-<a href="https://github.com/Gustavo-rms-sys?tab=followers"><img src="https://img.shields.io/github/followers/Gustavo-rms-sys?style=flat-square&logo=github&logoColor=22D3EE&label=seguidores&labelColor=0A0E14&color=1E293B" alt="seguidores"/></a>
-<img src="https://komarev.com/ghpvc/?username=Gustavo-rms-sys&style=flat-square&color=1E293B&label=visitas" alt="visitas"/>
-<a href="mailto:marcommc4@gmail.com"><img src="https://img.shields.io/badge/email-marcommc4%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=22D3EE&labelColor=0A0E14" alt="email"/></a>
-<img src="https://img.shields.io/badge/estado-disponible%20para%20proyectos-0A0E14?style=flat-square&labelColor=0A0E14&color=16A34A" alt="disponible"/>
+<a href="https://www.linkedin.com/in/marco-gustavo-miranda-cruz-0a0640456/"><img src="https://img.shields.io/badge/LinkedIn-Marco%20Gustavo%20Miranda%20Cruz-1F2D42?style=flat-square&logo=linkedin&logoColor=C6BCA4&labelColor=0E1623" alt="LinkedIn"/></a>
+<a href="mailto:marcog.mirandac.sis@gmail.com"><img src="https://img.shields.io/badge/Correo-marcog.mirandac.sis%40gmail.com-1F2D42?style=flat-square&logo=maildotru&logoColor=C6BCA4&labelColor=0E1623" alt="Correo"/></a>
+<a href="https://github.com/Gustavo-rms-sys?tab=followers"><img src="https://img.shields.io/github/followers/Gustavo-rms-sys?style=flat-square&logo=github&logoColor=C6BCA4&label=seguidores&labelColor=0E1623&color=1F2D42" alt="Seguidores"/></a>
+<img src="https://komarev.com/ghpvc/?username=Gustavo-rms-sys&style=flat-square&color=1F2D42&label=visitas" alt="Visitas"/>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
-## `01` ▸ SOBRE MÍ · ABOUT ME
+## `01` ▸ PERFIL · PROFILE
 
-> **ES** — Desarrollador Full Stack. Construyo aplicaciones web completas: interfaces rápidas, APIs sólidas y la infraestructura que las sostiene. Me interesa el sistema entero, no solo la capa que me toca.
+> **ES** — Ingeniero de sistemas y desarrollador Full Stack. Construyo aplicaciones web completas: interfaces cuidadas, APIs sólidas y la infraestructura que las sostiene. Me interesa el sistema entero, no solo la capa que me toca.
 >
-> **EN** — Full Stack Developer. I build complete web applications: fast interfaces, solid APIs and the infrastructure behind them. I care about the whole system, not just my own layer of it.
+> **EN** — Systems engineer and Full Stack Developer. I build complete web applications: careful interfaces, solid APIs and the infrastructure behind them. I care about the whole system, not just my own layer of it.
 
 ```ts
-const gustavo = {
-  rol:         "Full Stack Developer",
+const marco = {
+  nombre:      "Ing. Marco Gustavo Miranda Cruz",
+  rol:         "Full Stack Developer · Ingeniero de Sistemas",
   enfoque:     ["Web Apps", "APIs REST", "Automatización", "Infraestructura"],
   stack:       ["TypeScript", "React", "Node.js", "Python", "PostgreSQL", "Docker"],
   entorno:     ["Linux", "Windows Server", "Git", "VS Code"],
@@ -31,30 +32,23 @@ const gustavo = {
 } as const;
 ```
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## `02` ▸ STACK
 
 <div align="center">
 
-<sub>**FRONTEND**</sub><br/>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Vite, HTML, CSS"/>
-
-<sub>**BACKEND · DATOS**</sub><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,mysql,mongodb&theme=dark" alt="Node.js, Express, Python, PostgreSQL, MySQL, MongoDB"/>
-
-<sub>**SISTEMAS · DEVOPS**</sub><br/>
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash,powershell,vscode&theme=dark" alt="Linux, Docker, Git, GitHub, Bash, PowerShell, VS Code"/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/stack.svg?v=1" width="88%" alt="Stack técnico: lenguajes, frontend, backend, datos y sistemas"/>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## `03` ▸ CÓMO TRABAJO · HOW I WORK
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/arquitectura.svg?v=2" width="100%" alt="Arquitectura de extremo a extremo: interfaz, lógica, API, datos e infraestructura"/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/arquitectura.svg?v=4" width="100%" alt="Arquitectura de extremo a extremo: interfaz, lógica, API, datos e infraestructura"/>
 
 </div>
 
@@ -63,11 +57,12 @@ const gustavo = {
 
   Ahora mismo las tres imprimirían ceros o cuadrículas vacías, que resta
   más de lo que suma. Descomenta el bloque cuando tengas repos y commits.
+  Los colores ya están en la paleta azul/crema.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=22D3EE&icon_color=A855F7&text_color=94A3B8&hide=issues" alt="estadísticas"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-rms-sys&layout=compact&langs_count=8&hide_border=true&bg_color=0A0E14&title_color=22D3EE&text_color=94A3B8" alt="lenguajes"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gustavo-rms-sys&show_icons=true&hide_border=true&hide=issues&bg_color=0E1623&title_color=C6BCA4&icon_color=6C9BD1&text_color=8FA0B5" alt="estadísticas"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-rms-sys&layout=compact&langs_count=8&hide_border=true&bg_color=0E1623&title_color=C6BCA4&text_color=8FA0B5" alt="lenguajes"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/output/snake-dark.svg"/>
@@ -78,7 +73,7 @@ const gustavo = {
 </div>
 -->
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## `04` ▸ PROYECTOS · PROJECTS
 
@@ -87,7 +82,7 @@ const gustavo = {
   Paste one card per repo, replacing NOMBRE-DEL-REPO.
 
 <a href="https://github.com/Gustavo-rms-sys/NOMBRE-DEL-REPO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gustavo-rms-sys&repo=NOMBRE-DEL-REPO&hide_border=true&bg_color=0A0E14&title_color=22D3EE&text_color=94A3B8&icon_color=A855F7" alt="repo"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gustavo-rms-sys&repo=NOMBRE-DEL-REPO&hide_border=true&bg_color=0E1623&title_color=C6BCA4&text_color=8FA0B5&icon_color=6C9BD1" alt="repo"/>
 </a>
 -->
 
@@ -99,20 +94,24 @@ drwxr-xr-x  .  [ en construcción · under construction ]
 
 <div align="center"><sub>Los primeros repositorios llegan pronto · First repositories coming soon</sub></div>
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## `05` ▸ CONTACTO · GET IN TOUCH
 
 <div align="center">
 
-<a href="mailto:marcommc4@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0E14?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Gmail"/></a>
-<a href="https://github.com/Gustavo-rms-sys"><img src="https://img.shields.io/badge/GitHub-0A0E14?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/marco-gustavo-miranda-cruz-0a0640456/"><img src="https://img.shields.io/badge/LinkedIn-0E1623?style=for-the-badge&logo=linkedin&logoColor=C6BCA4" alt="LinkedIn"/></a>
+<a href="mailto:marcog.mirandac.sis@gmail.com"><img src="https://img.shields.io/badge/Correo-0E1623?style=for-the-badge&logo=maildotru&logoColor=C6BCA4" alt="Correo"/></a>
+<a href="https://github.com/Gustavo-rms-sys"><img src="https://img.shields.io/badge/GitHub-0E1623?style=for-the-badge&logo=github&logoColor=C6BCA4" alt="GitHub"/></a>
 
-<!--
-  Descomenta cuando tengas el enlace · Uncomment once you have the link
-<a href="https://linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A0E14?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
--->
+<br/>
 
-<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/footer.svg" width="100%" alt="gracias por pasar"/>
+<sub>
+
+**Correo** · [marcog.mirandac.sis@gmail.com](mailto:marcog.mirandac.sis@gmail.com) &nbsp;·&nbsp; **LinkedIn** · [marco-gustavo-miranda-cruz](https://www.linkedin.com/in/marco-gustavo-miranda-cruz-0a0640456/)
+
+</sub>
+
+<img src="https://raw.githubusercontent.com/Gustavo-rms-sys/Gustavo-rms-sys/main/assets/footer.svg?v=3" width="100%" alt="Ing. Marco Gustavo Miranda Cruz"/>
 
 </div>

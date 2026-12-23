@@ -1,13 +1,13 @@
-# Gustavo RMS
+# Ing. Marco Gustavo Miranda Cruz
 
-**Full Stack Developer** · Web & Systems
+**Ingeniero de Sistemas · Full Stack Developer**
 
-Construyo aplicaciones web de principio a fin: interfaces rápidas, APIs sólidas y la infraestructura que las sostiene.
-*I build web applications end to end: fast interfaces, solid APIs and the infrastructure behind them.*
+Construyo aplicaciones web de principio a fin: interfaces cuidadas, APIs sólidas y la infraestructura que las sostiene.
+*I build web applications end to end: careful interfaces, solid APIs and the infrastructure behind them.*
 
-[![Email](https://img.shields.io/badge/Email-marcommc4%40gmail.com-24292F?style=flat-square&logo=gmail&logoColor=white)](mailto:marcommc4@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Gustavo--rms--sys-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Gustavo-rms-sys)
-![Followers](https://img.shields.io/github/followers/Gustavo-rms-sys?style=flat-square&label=Seguidores&color=24292F)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marco%20Gustavo%20Miranda%20Cruz-1F2D42?style=flat-square&logo=linkedin&logoColor=C6BCA4&labelColor=0E1623)](https://www.linkedin.com/in/marco-gustavo-miranda-cruz-0a0640456/)
+[![Correo](https://img.shields.io/badge/Correo-marcog.mirandac.sis%40gmail.com-1F2D42?style=flat-square&logo=maildotru&logoColor=C6BCA4&labelColor=0E1623)](mailto:marcog.mirandac.sis@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Gustavo--rms--sys-1F2D42?style=flat-square&logo=github&logoColor=C6BCA4&labelColor=0E1623)](https://github.com/Gustavo-rms-sys)
 
 ---
 
@@ -67,6 +67,6 @@ Proyectos en preparación · Projects in progress — pronto aquí.
 
 ## Contacto · Contact
 
-¿Tienes un proyecto en mente? Escríbeme a **[marcommc4@gmail.com](mailto:marcommc4@gmail.com)**.
+¿Tienes un proyecto en mente? Escríbeme a **[marcog.mirandac.sis@gmail.com](mailto:marcog.mirandac.sis@gmail.com)** o conectemos en **[LinkedIn](https://www.linkedin.com/in/marco-gustavo-miranda-cruz-0a0640456/)**.
 
-*Got a project in mind? Reach me at **[marcommc4@gmail.com](mailto:marcommc4@gmail.com)**.*
+*Got a project in mind? Reach me at **[marcog.mirandac.sis@gmail.com](mailto:marcog.mirandac.sis@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/marco-gustavo-miranda-cruz-0a0640456/)**.*

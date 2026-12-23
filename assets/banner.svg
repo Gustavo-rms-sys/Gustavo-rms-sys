@@ -1,90 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Gustavo RMS - Full Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Ing. Marco Gustavo Miranda Cruz — Full Stack Developer">
   <defs>
-    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="45%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#C084FC"/>
-    </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
-    </linearGradient>
     <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C6BCA4" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#C6BCA4" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#6C9BD1" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#6C9BD1" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M44 0 H0 V44" fill="none" stroke="#162233" stroke-width="1"/>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8DED0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E8DED0" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#E8DED0" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0 H0 V48" fill="none" stroke="#141E2C" stroke-width="1"/>
     </pattern>
-    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="10"/>
-    </filter>
   </defs>
 
-  <rect width="1200" height="300" fill="#0A0E14"/>
-
-  <g opacity="0.85">
-    <rect x="-44" y="-44" width="1288" height="388" fill="url(#grid)">
+  <rect width="1200" height="300" fill="#0E1623"/>
+  <g opacity="0.75">
+    <rect x="-48" y="-48" width="1296" height="396" fill="url(#grid)">
       <animateTransform attributeName="transform" type="translate"
-                        values="0 0; 44 44; 0 0" dur="14s" repeatCount="indefinite"/>
+                        values="0 0; 48 48; 0 0" dur="26s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <ellipse cx="330" cy="150" rx="340" ry="190" fill="url(#glowA)">
-    <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/>
-  </ellipse>
-  <ellipse cx="880" cy="160" rx="340" ry="190" fill="url(#glowB)">
-    <animate attributeName="opacity" values="1;0.7;1" dur="7s" repeatCount="indefinite"/>
-  </ellipse>
-
-  <rect x="-320" y="0" width="320" height="300" fill="url(#beam)">
-    <animate attributeName="x" from="-320" to="1200" dur="7s" repeatCount="indefinite"/>
+  <rect x="-360" y="0" width="360" height="300" fill="url(#sweep)">
+    <animate attributeName="x" from="-360" to="1200" dur="13s" repeatCount="indefinite"/>
   </rect>
 
-  <g stroke="#22D3EE" stroke-width="2" fill="none" opacity="0.55">
-    <path d="M34 66 V34 H78"/>
-    <path d="M1166 66 V34 H1122"/>
-    <path d="M34 234 V266 H78"/>
-    <path d="M1166 234 V266 H1122"/>
-    <animate attributeName="opacity" values="0.35;0.8;0.35" dur="4s" repeatCount="indefinite"/>
+  <g stroke="#C6BCA4" stroke-width="1.5" fill="none" opacity="0.4">
+    <path d="M44 74 V44 H92"/>
+    <path d="M1156 74 V44 H1108"/>
+    <path d="M44 226 V256 H92"/>
+    <path d="M1156 226 V256 H1108"/>
   </g>
 
-  <text x="600" y="92" text-anchor="middle"
+  <text x="600" y="98" text-anchor="middle"
         font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
-        font-size="15" letter-spacing="8" fill="#38BDF8" opacity="0.75">
-    ── FULL STACK DEVELOPER ──
+        font-size="13" letter-spacing="6" fill="#6C9BD1">
+    INGENIERO DE SISTEMAS · FULL STACK DEVELOPER
   </text>
 
-  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
-     font-size="78" font-weight="700" letter-spacing="4" text-anchor="middle">
-    <text x="600" y="168" fill="url(#title)" filter="url(#soft)" opacity="0.75">
-      GUSTAVO RMS
-      <animate attributeName="opacity" values="0.45;0.9;0.45" dur="5s" repeatCount="indefinite"/>
-    </text>
-    <text x="600" y="168" fill="url(#title)">GUSTAVO RMS</text>
-  </g>
-
-  <rect x="300" y="190" width="600" height="2" fill="url(#rule)"/>
-
-  <text x="600" y="224" text-anchor="middle"
-        font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
-        font-size="16" letter-spacing="5" fill="#64748B">
-    WEB APPS · REST APIs · AUTOMATION · INFRASTRUCTURE
+  <text x="600" y="168" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', 'Nimbus Roman', serif"
+        font-size="52" letter-spacing="1.5" fill="#E8DED0">
+    Ing. Marco Gustavo Miranda Cruz
   </text>
 
-  <text x="600" y="262" text-anchor="middle"
+  <rect x="390" y="192" width="420" height="1" fill="url(#rule)"/>
+
+  <text x="600" y="223" text-anchor="middle"
         font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
-        font-size="16" fill="#22D3EE">
-    <tspan fill="#A855F7">$</tspan> gustavo --init --stack=fullstack<tspan dx="4" fill="#E2E8F0">&#9612;<animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></tspan>
+        font-size="13" letter-spacing="4" fill="#7E8FA6">
+    WEB APPS · REST APIs · AUTOMATIZACIÓN · INFRAESTRUCTURA
+  </text>
+
+  <text x="600" y="258" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
+        font-size="13.5" fill="#6C9BD1">
+    <tspan fill="#C6BCA4">$</tspan> marco --stack=fullstack<tspan dx="4" fill="#E8DED0">&#9612;<animate attributeName="opacity" values="1;1;0;0" dur="1.3s" repeatCount="indefinite"/></tspan>
   </text>
 </svg>

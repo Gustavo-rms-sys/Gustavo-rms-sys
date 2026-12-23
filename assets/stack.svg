@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306" role="img" aria-label="Stack tecnico: lenguajes, frontend, backend, datos y sistemas">
+  <defs>
+    <pattern id="kgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0 H0 V32" fill="none" stroke="#131D2B" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="krule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C6BCA4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#6C9BD1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="306" fill="#0E1623"/>
+  <rect width="800" height="306" fill="url(#kgrid)" opacity="0.7"/>
+
+  <text x="400" y="32" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
+        font-size="13" letter-spacing="5" fill="#7E8FA6">
+    STACK TÉCNICO · TECH STACK
+  </text>
+  <rect x="300" y="42" width="200" height="1" fill="url(#krule)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
+
+    <g font-size="12" letter-spacing="2" fill="#6C9BD1" text-anchor="end">
+      <text x="160" y="78">LENGUAJES</text>
+      <text x="160" y="126">FRONTEND</text>
+      <text x="160" y="174">BACKEND</text>
+      <text x="160" y="222">DATOS</text>
+      <text x="160" y="270">SISTEMAS</text>
+    </g>
+
+    <g fill="#16202E" stroke="#22314A">
+      <rect x="176" y="56" width="118" height="30" rx="5"/>
+      <rect x="304" y="56" width="118" height="30" rx="5"/>
+      <rect x="432" y="56" width="82"  height="30" rx="5"/>
+      <rect x="524" y="56" width="64"  height="30" rx="5"/>
+      <rect x="598" y="56" width="118" height="30" rx="5"/>
+
+      <rect x="176" y="104" width="73"  height="30" rx="5"/>
+      <rect x="259" y="104" width="91"  height="30" rx="5"/>
+      <rect x="360" y="104" width="136" height="30" rx="5"/>
+      <rect x="506" y="104" width="64"  height="30" rx="5"/>
+      <rect x="580" y="104" width="73"  height="30" rx="5"/>
+      <rect x="663" y="104" width="64"  height="30" rx="5"/>
+
+      <rect x="176" y="152" width="91"  height="30" rx="5"/>
+      <rect x="277" y="152" width="91"  height="30" rx="5"/>
+      <rect x="378" y="152" width="109" height="30" rx="5"/>
+      <rect x="497" y="152" width="82"  height="30" rx="5"/>
+
+      <rect x="176" y="200" width="118" height="30" rx="5"/>
+      <rect x="304" y="200" width="73"  height="30" rx="5"/>
+      <rect x="387" y="200" width="91"  height="30" rx="5"/>
+
+      <rect x="176" y="248" width="73"  height="30" rx="5"/>
+      <rect x="259" y="248" width="154" height="30" rx="5"/>
+      <rect x="423" y="248" width="82"  height="30" rx="5"/>
+      <rect x="515" y="248" width="55"  height="30" rx="5"/>
+      <rect x="580" y="248" width="73"  height="30" rx="5"/>
+      <rect x="663" y="248" width="91"  height="30" rx="5"/>
+    </g>
+
+    <g font-size="13" fill="#E3D9C6" text-anchor="middle">
+      <text x="235" y="76">TypeScript</text>
+      <text x="363" y="76">JavaScript</text>
+      <text x="473" y="76">Python</text>
+      <text x="556" y="76">Bash</text>
+      <text x="657" y="76">PowerShell</text>
+
+      <text x="212" y="124">React</text>
+      <text x="304" y="124">Next.js</text>
+      <text x="428" y="124">Tailwind CSS</text>
+      <text x="538" y="124">Vite</text>
+      <text x="616" y="124">HTML5</text>
+      <text x="695" y="124">CSS3</text>
+
+      <text x="221" y="172">Node.js</text>
+      <text x="322" y="172">Express</text>
+      <text x="432" y="172">REST APIs</text>
+      <text x="538" y="172">Python</text>
+
+      <text x="235" y="220">PostgreSQL</text>
+      <text x="340" y="220">MySQL</text>
+      <text x="432" y="220">MongoDB</text>
+
+      <text x="212" y="268">Linux</text>
+      <text x="336" y="268">Windows Server</text>
+      <text x="464" y="268">Docker</text>
+      <text x="542" y="268">Git</text>
+      <text x="616" y="268">CI/CD</text>
+      <text x="708" y="268">VS Code</text>
+    </g>
+  </g>
+</svg>
